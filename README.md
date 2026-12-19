@@ -14,6 +14,6 @@
 ## Скачать
 
 Архив: [MultiToolAntivirus-Windows.zip](../../releases/download/v1.0/MultiToolAntivirus-Windows.zip)
-SHA-256: `6df031c4db1a34f959a0889930af7aa9b8b38442381374fc58a9ce5eb904eb99`
+SHA-256: `c9e68689878c396b7aeed5eeddfdf69cbfffe694a93f635ce384e5dfca19529f`
 
 Распакуйте архив целиком (папка `MultiToolAntivirus` с `_internal`) и запустите `MultiToolAntivirus.exe`.
